@@ -1,0 +1,22 @@
+# Session data
+.pi-*/
+session.jsonl
+tool-metadata.json
+long_responses/
+data/
+downloads/
+attachments/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
